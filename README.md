@@ -2,9 +2,13 @@
 
 What the mod changes on the controller:
 Scales & Chords stay active: When you pick a scale or chord progression and go back to Song, Plugin, or Mix view, the pads actually keep your scale/chords instead of resetting to Chromatic. I also added Chromatic directly into the Scale list so you can switch back to a normal keyboard layout whenever you want. (Drum tracks, Sequencer, and Launcher still work normally).
+
 2 extra tabs in the Add menu: Unlocked the two unused top LCD buttons in the Add menu—one for 3rd-party VSTi synths (VST2 & VST3) and one for 3rd-party effects.
+
 Custom knob names & colors: You can rename cryptic VST parameters (up to 10 chars) per plugin and assign custom colors to them. It changes the text color, the on-screen pot, and the physical LED ring around the knob.
+
 16 Control Link pages: Bumped the Control Link limit from 8 pages (64 knobs) up to 16 pages (128 knobs) per plugin.
+
 More scales & progressions: Unlocked some hidden built-in scales and raised the custom scale/chord list limits to 200.
 
 What the companion app (Motion 32 Manager) does:
