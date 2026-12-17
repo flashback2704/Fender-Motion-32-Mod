@@ -26,9 +26,13 @@ A custom device script modification and Windows companion editor (Motion 32 Mana
 # Motion 32 Manager (Windows Companion App)
 
 • Built-in VST3 & VST2 GUI Host + Parameter Learn: Open your synth's actual interface right inside the manager (running in an isolated child process), tweak any knob on the plugin, and drag-and-drop the captured parameter straight onto your Control Link slots.
+
 • Plug-in Manager with Studio Pro Thumbnails: Scans your Studio Pro VST2/VST3 database, displays your plugin thumbnails on cards, and shows a live OLED preview of your Add menu tabs.
+
 • Control Link Simulator (16 Pages): Drag-and-drop knobs and pages, double-click page titles to rename them, and customize LED colors.
+
 • Interactive Hardware Preview & Live Audio: Photorealistic Motion 32 preview with live OLED screen, touch strips, 12-key piano scale editor, 4x4 chord progression builder (with .mid import and 280 genre presets), plus instant audio preview with 20 pad sounds and octave shifting.
+
 • 1-Click .zip Backup & Restore: Back up all modded scripts and .surfacedata mappings before updating Fender Studio Pro 8.
 
 
@@ -44,8 +48,11 @@ A custom device script modification and Windows companion editor (Motion 32 Mana
 Quick Installation (Windows 10 / 11)
 
 1. Back up your original folder: C:\Program Files\Fender\Studio Pro 8\devices\Fender\Motion 32\
+
 2. Copy the modded files from 1_Device_Files into that directory.
+
 3. Run Motion32Manager.exe as Administrator (required to write inside Program Files; .bak backups are created automatically).
+
 4. Close Fender Studio Pro 8 before modifying .surfacedata knob assignments directly in the simulator.
 
 
