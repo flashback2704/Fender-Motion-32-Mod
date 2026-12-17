@@ -9,18 +9,22 @@ Scales & Chords stay active: When you pick a scale or chord progression and go b
 Custom knob names & colors: You can rename cryptic VST parameters (up to 10 chars) per plugin and assign custom colors to them. It changes the text color, the on-screen pot, and the physical LED ring around the knob.
 
 16 Control Link pages: Bumped the Control Link limit from 8 pages (64 knobs) up to 16 pages (128 knobs) per plugin.
+<img width="2249" height="1267" alt="2" src="https://github.com/user-attachments/assets/9f3e2f54-7427-43cf-ad87-d15e432835b5" />
 
 More scales & progressions: Unlocked some hidden built-in scales and raised the custom scale/chord list limits to 200.
 
 What the companion app (Motion 32 Manager) does:
 
 Scans your Studio Pro VST2/VST3 database so you can add/reorder plugins in the Add menu with a click.
+<img width="2230" height="1259" alt="1" src="https://github.com/user-attachments/assets/74f088a2-6da3-49f4-a18b-003c289ef42b" />
 
 Lets you scan VST parameters, rename them, and pick LED colors using a 2x4 visual preview of your 16 Control Link pages (you can double-click empty slots to assign parameters directly).
 
 Includes a 4x4 chord progression builder, .mid file importer, and a bunch of preset progressions sorted by genre (Dub Techno, Synthwave, Prog House, Ambient, etc.).
+<img width="2227" height="1251" alt="3" src="https://github.com/user-attachments/assets/be99cf80-6d7a-458b-be06-f8099599c41a" />
 
 Has a 12-key custom scale editor with a 32-pad preview.
+<img width="2236" height="1266" alt="4" src="https://github.com/user-attachments/assets/3dd58676-4793-4d02-a00a-0b10f12d7bf4" />
 
 Has a 1-click .zip backup/restore button so Studio Pro updates don't wipe your setup.
 
