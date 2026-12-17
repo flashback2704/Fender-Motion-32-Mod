@@ -4,22 +4,22 @@ A custom device script modification and Windows companion editor (Motion 32 Mana
 
 # Key Features & Controller Script Fixes
 
-# Persistent Scale & Chord Modes (Scale Lock): 
+  Persistent Scale & Chord Modes (Scale Lock): 
   Selected scales and chord progressions stay active on the 32 pads when switching back to Song, Plugin, or Mix mode instead of resetting to Chromatic. Includes Chromatic directly in the Scale menu for quick switching.
 
-# Load 3rd-Party VST2 & VST3 Plugins from the Add Menu: 
+  Load 3rd-Party VST2 & VST3 Plugins from the Add Menu: 
   Unlocks the two unused top LCD buttons in the controller's Add menu to create dedicated tabs for your 3rd-party instruments (VSTi) and effects (FX).
 
-# 16 Control Link Pages (128 Knobs per Plugin): 
+  16 Control Link Pages (128 Knobs per Plugin): 
   Expands the Control Link focus mapping limit from 8 pages (64 parameters) up to 16 pages (128 parameters).
 
-# Custom Knob Labels & RGB LED Ring Colors: 
+  Custom Knob Labels & RGB LED Ring Colors: 
   Rename cryptic VST parameter names (up to 10 characters per plugin) and assign custom colors to the LCD text, on-screen graphic pot, and physical LED ring around each rotary encoder. Unmapped encoders are dimmed with the "Assign" label removed.
 
-# 1-Click Plugin Window Toggle: 
+  1-Click Plugin Window Toggle: 
   Pressing the Plugin button opens the active track's plugin GUI, and pressing it again closes it without needing Shift + Plugin.
 
-# Expanded Scales & Chord Progressions: 
+  Expanded Scales & Chord Progressions: 
   Unlocks hidden built-in scales and expands custom scale/chord list limits to 500 entries.
 
   
