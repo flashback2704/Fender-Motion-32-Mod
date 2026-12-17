@@ -31,7 +31,11 @@ Has a 1-click .zip backup/restore button so Studio Pro updates don't wipe your s
 Supports English and Polish, dark UI.
 
 Quick install notes:
+
 Back up your original Motion 32 folder from C:\Program Files\Fender\Studio Pro 8\devices\Fender\ first!
+
 Copy the modded files from 1_Device_Files into that folder.
+
 Run Motion32Manager.exe as Admin (needed because the device folder is inside Program Files; the app creates .bak backups automatically before saving anything). Note: Windows SmartScreen will probably pop up since it's an unsigned indie .exe—just hit "More info" -> "Run anyway".
+
 Close Studio Pro 8 before editing knob assignments in the 2x4 simulator, otherwise Studio Pro will overwrite the .surfacedata file when it closes.
