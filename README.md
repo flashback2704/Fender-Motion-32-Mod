@@ -1,41 +1,51 @@
-# Fender Motion 32 script for Studio Pro 8 + built a small Windows app to manage custom VSTs, knob colors, scales & chordsender-Motion-32-Mod
+# Fender Motion 32 Mod & Manager App for Fender Studio Pro 8 (Studio One)
 
-What the mod changes on the controller:
+A custom device script modification and Windows companion editor (Motion 32 Manager) for the Fender Motion 32 MIDI controller in Fender Studio Pro 8 (and PreSonus Studio One).
 
-Scales & Chords stay active: When you pick a scale or chord progression and go back to Song, Plugin, or Mix view, the pads actually keep your scale/chords instead of resetting to Chromatic. I also added Chromatic directly into the Scale list so you can switch back to a normal keyboard layout whenever you want. (Drum tracks, Sequencer, and Launcher still work normally).
+# Key Features & Controller Script Fixes
 
-2 extra tabs in the Add menu: Unlocked the two unused top LCD buttons in the Add menu—one for 3rd-party VSTi synths (VST2 & VST3) and one for 3rd-party effects.
+# Persistent Scale & Chord Modes (Scale Lock): 
+  Selected scales and chord progressions stay active on the 32 pads when switching back to Song, Plugin, or Mix mode instead of resetting to Chromatic. Includes Chromatic directly in the Scale menu for quick switching.
+
+# Load 3rd-Party VST2 & VST3 Plugins from the Add Menu: 
+  Unlocks the two unused top LCD buttons in the controller's Add menu to create dedicated tabs for your 3rd-party instruments (VSTi) and effects (FX).
+
+# 16 Control Link Pages (128 Knobs per Plugin): 
+  Expands the Control Link focus mapping limit from 8 pages (64 parameters) up to 16 pages (128 parameters).
+
+# Custom Knob Labels & RGB LED Ring Colors: 
+  Rename cryptic VST parameter names (up to 10 characters per plugin) and assign custom colors to the LCD text, on-screen graphic pot, and physical LED ring around each rotary encoder. Unmapped encoders are dimmed with the "Assign" label removed.
+
+# 1-Click Plugin Window Toggle: 
+  Pressing the Plugin button opens the active track's plugin GUI, and pressing it again closes it without needing Shift + Plugin.
+
+# Expanded Scales & Chord Progressions: 
+  Unlocks hidden built-in scales and expands custom scale/chord list limits to 500 entries.
+
+  
+# Motion 32 Manager (Windows Companion App)
+
+• Built-in VST3 & VST2 GUI Host + Parameter Learn: Open your synth's actual interface right inside the manager (running in an isolated child process), tweak any knob on the plugin, and drag-and-drop the captured parameter straight onto your Control Link slots.
+• Plug-in Manager with Studio Pro Thumbnails: Scans your Studio Pro VST2/VST3 database, displays your plugin thumbnails on cards, and shows a live OLED preview of your Add menu tabs.
+• Control Link Simulator (16 Pages): Drag-and-drop knobs and pages, double-click page titles to rename them, and customize LED colors.
+• Interactive Hardware Preview & Live Audio: Photorealistic Motion 32 preview with live OLED screen, touch strips, 12-key piano scale editor, 4x4 chord progression builder (with .mid import and 280 genre presets), plus instant audio preview with 20 pad sounds and octave shifting.
+• 1-Click .zip Backup & Restore: Back up all modded scripts and .surfacedata mappings before updating Fender Studio Pro 8.
+
+
 <img width="2230" height="1259" alt="1" src="https://github.com/user-attachments/assets/74f088a2-6da3-49f4-a18b-003c289ef42b" />
 
-Custom knob names & colors: You can rename cryptic VST parameters (up to 10 chars) per plugin and assign custom colors to them. It changes the text color, the on-screen pot, and the physical LED ring around the knob.
-
-16 Control Link pages: Bumped the Control Link limit from 8 pages (64 knobs) up to 16 pages (128 knobs) per plugin.
 <img width="2249" height="1267" alt="2" src="https://github.com/user-attachments/assets/9f3e2f54-7427-43cf-ad87-d15e432835b5" />
 
-More scales & progressions: Unlocked some hidden built-in scales and raised the custom scale/chord list limits to 500.
-
-What the companion app (Motion 32 Manager) does:
-
-Scans your Studio Pro VST2/VST3 database so you can add/reorder plugins in the Add menu with a click.
-
-Lets you scan VST parameters, rename them, and pick LED colors using a 2x4 visual preview of your 16 Control Link pages (you can double-click empty slots to assign parameters directly).
-
-Includes a 4x4 chord progression builder, .mid file importer, and a bunch of preset progressions sorted by genre (Dub Techno, Synthwave, Prog House, Ambient, etc.).
 <img width="2227" height="1251" alt="3" src="https://github.com/user-attachments/assets/be99cf80-6d7a-458b-be06-f8099599c41a" />
 
-Has a 12-key custom scale editor with a 32-pad preview.
 <img width="2236" height="1266" alt="4" src="https://github.com/user-attachments/assets/3dd58676-4793-4d02-a00a-0b10f12d7bf4" />
 
-Has a 1-click .zip backup/restore button so Studio Pro updates don't wipe your setup.
 
-Supports English and Polish, dark UI.
+Quick Installation (Windows 10 / 11)
 
-Quick install notes:
+1. Back up your original folder: C:\Program Files\Fender\Studio Pro 8\devices\Fender\Motion 32\
+2. Copy the modded files from 1_Device_Files into that directory.
+3. Run Motion32Manager.exe as Administrator (required to write inside Program Files; .bak backups are created automatically).
+4. Close Fender Studio Pro 8 before modifying .surfacedata knob assignments directly in the simulator.
 
-Back up your original Motion 32 folder from C:\Program Files\Fender\Studio Pro 8\devices\Fender\ first!
 
-Copy the modded files from 1_Device_Files into that folder.
-
-Run Motion32Manager.exe as Admin (needed because the device folder is inside Program Files; the app creates .bak backups automatically before saving anything). Note: Windows SmartScreen will probably pop up since it's an unsigned indie .exe—just hit "More info" -> "Run anyway".
-
-Close Studio Pro 8 before editing knob assignments in the 2x4 simulator, otherwise Studio Pro will overwrite the .surfacedata file when it closes.
