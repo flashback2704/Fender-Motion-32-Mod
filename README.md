@@ -1,4 +1,4 @@
-# FFender Motion 32 script for Studio Pro 8 + built a small Windows app to manage custom VSTs, knob colors, scales & chordsender-Motion-32-Mod
+# Fender Motion 32 script for Studio Pro 8 + built a small Windows app to manage custom VSTs, knob colors, scales & chordsender-Motion-32-Mod
 
 What the mod changes on the controller:
 
