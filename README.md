@@ -2,6 +2,8 @@
 
 A custom device script modification and Windows companion editor (Motion 32 Manager) for the Fender Motion 32 MIDI controller in Fender Studio Pro 8 (and PreSonus Studio One).
 
+<img width="546" height="632" alt="Guides" src="https://github.com/user-attachments/assets/6bc63368-5ec5-4293-9d74-8c48e8d83924" />
+
 # Key Features & Controller Script Fixes
 
   Persistent Scale & Chord Modes (Scale Lock): 
@@ -43,8 +45,6 @@ A custom device script modification and Windows companion editor (Motion 32 Mana
 <img width="2227" height="1251" alt="3" src="https://github.com/user-attachments/assets/be99cf80-6d7a-458b-be06-f8099599c41a" />
 
 <img width="2236" height="1266" alt="4" src="https://github.com/user-attachments/assets/3dd58676-4793-4d02-a00a-0b10f12d7bf4" />
-
-<img width="500" height="600" alt="Guides" src="https://github.com/user-attachments/assets/c4e5f377-f163-4246-8f8b-5663b6eb611f" />
 
 
 Quick Installation (Windows 10 / 11)
