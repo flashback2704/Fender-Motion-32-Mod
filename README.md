@@ -44,6 +44,8 @@ A custom device script modification and Windows companion editor (Motion 32 Mana
 
 <img width="2236" height="1266" alt="4" src="https://github.com/user-attachments/assets/3dd58676-4793-4d02-a00a-0b10f12d7bf4" />
 
+<img width="824" height="1088" alt="Guides" src="https://github.com/user-attachments/assets/6fda499c-f50b-4a71-b1d8-c8c79e4039bd" />
+
 
 Quick Installation (Windows 10 / 11)
 
